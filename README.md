@@ -23,6 +23,14 @@ A beginner-level C++ project developed to practise fundamental programming conce
 - User Input
 - Basic Problem-Solving
 
+## DEMO Screenshots
+
+**Tic-Tac-Toe:**
+<img width="535" height="890" alt="Tic-Tac-Toe" src="https://github.com/user-attachments/assets/f87fc65e-9df6-4d13-bef6-c4364801553f" />
+
+**Finding Number:**
+<img width="590" height="563" alt="Fnding-Number" src="https://github.com/user-attachments/assets/c5a4ddd4-d459-40bb-b6bc-8ad2e9f5d0ca" />
+
 ## Purpose
 
 These projects were developed as part of my journey of learning C++ and applying programming concepts through practical implementation.
