@@ -14,7 +14,7 @@ A two-player console-based Tic-Tac-Toe game developed using C++.
 - Game Logic
 - Win and Tie Detection
 
-### 2. Finding Number
+### 2. Number-Guessing-Game
 A beginner-level C++ project developed to practise fundamental programming concepts.
 
 **Concepts used:**
